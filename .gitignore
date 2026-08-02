@@ -1,0 +1,19 @@
+# Python & Jupyter
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+*.pyo
+
+# Arquivos temporários de desenvolvimento
+cells_dump.txt
+pipeline_out.txt
+modify_notebook.py
+add_holidays.py
+fix_*.py
+check_pipeline.py
+update_to_monthly.py
+
+# Sistema Operacional / IDE
+.DS_Store
+Thumbs.db
+.vscode/
